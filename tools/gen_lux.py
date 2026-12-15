@@ -338,6 +338,8 @@ def home():
     press = ''.join(f'''<a class="press" href="{u}"><span style="{MONO}; font-size: 11px; color: {MUTE}">{o}</span>
 <span class="h" style="{SANS}; font-size: 22px; line-height: 1.2; letter-spacing: -0.02em">{h} {ARROW}</span>
 <span style="font-size: 15px; line-height: 1.45; color: #3a362f">{dsc}</span></a>''' for o, h, dsc, u in PRESS)
+    import re as _r0
+    _re_row = _r0.compile(r'[^a-z0-9]+')
     rows = ''
     for n, (t, cat, role, w, key, spot) in enumerate(P):
         peek = ''
@@ -353,8 +355,8 @@ def home():
             pdata += f' data-k1="{k1}" data-k2="{k2}" data-y="{yr.group(1) if yr else ""}"'
         wnb = ' · '.join((lambda q: (q.rsplit('\u00a0', 1)[0] + ' ' + q.rsplit('\u00a0', 1)[1]) if '&' in q else q)(seg.replace(' ', '\u00a0').replace('-', '\u2011')) for seg in (w or '').split(' · '))
         pdata += f' data-t="{t}" data-m="{role}" data-w="{wnb}" data-c="{CATCOL[cat]}" data-r="{"2 / 3" if cat in ("Film", "Television", "Game") else "1 / 1"}"'
-        go = f'<span class="go" style="{MONO}; font-size: 11px">{PLAY}{"Watch" if "instagram" in spot else "Listen"}</span>' if spot else f'<span class="go" style="{MONO}; font-size: 11px; color: {MUTE}">Broadcast</span>'
-        tag, attr = ('a', f' href="{spot}"' + (f' data-sp="{spid(spot)}" data-spt="{t}"' if spid(spot) else '')) if spot else ('div', '')
+        go = f'<span class="go" style="{MONO}; font-size: 11px">{PLAY}{"Watch" if "instagram" in spot else "Listen"}</span>' if spot else f'<span class="go" style="{MONO}; font-size: 11px; color: {MUTE}">Details</span>'
+        tag, attr = ('a', f' href="{spot}"' + (f' data-sp="{spid(spot)}" data-spt="{t}"' if spid(spot) else '')) if spot else ('a', ' href="/credits/#' + _re_row.sub('-', t.lower().replace('’', '').replace('&', 'and')).strip('-') + '"')  # rows with no player link to their credit (Clarity dead clicks, 2026-12-15)
         if t in REC:
             go = f'<span class="go" style="{MONO}; font-size: 11px">Story {ARROW}</span>'
             tag, attr = 'a', f' href="{REC[t]}"'
@@ -390,7 +392,7 @@ def home():
 
 <section aria-label="Orchestras and composers" style="{WRAP}; margin-top: 110px">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 28px 72px; padding: 24px 0; border-top: 1px solid {INK}; border-bottom: 1px solid {INK}">
-<div style="display: flex; flex-direction: column; gap: 8px"><span style="{MONO}; font-size: 11px; color: {MUTE}">Orchestras</span><p class="names" style="margin: 0; {COND}; font-size: 24px; line-height: 1.15; color: #1d6fc4">London Symphony Orchestra · New York Philharmonic · San Francisco Symphony · BBC Concert Orchestra · Seattle Symphony · National Arts Centre Orchestra</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="{MONO}; font-size: 11px; color: {MUTE}">Orchestras</span><p class="names" style="margin: 0; {COND}; font-size: 24px; line-height: 1.15; color: #1d6fc4"><a href="/work/rosalia-lux/" style="color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px">London Symphony Orchestra</a> · <a href="/holiday-library/" style="color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px">New York Philharmonic</a> · <a href="/live/" style="color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px">San Francisco Symphony</a> · <a href="/live/" style="color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px">BBC Concert Orchestra</a> · Seattle Symphony · National Arts Centre Orchestra</p></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><span style="{MONO}; font-size: 11px; color: {MUTE}">Orchestration teams for</span><p class="names" style="margin: 0; {COND}; font-size: 24px; line-height: 1.15; color: {C['mag']}">John Williams · Ludwig Göransson · Kris Bowers · Walter Murphy · Justin Hurwitz</p></div>
 </div>
 </section>
