@@ -62,7 +62,7 @@ def head(label, y, width):
 colw = W - 2 * M - pw - 24
 y = H - M - 96
 y = head('In one line', y, colw)
-y = para('Kyle Daniel Gordon was the orchestrator on all 19 tracks of Rosalía’s LUX, recorded with the London Symphony '
+y = para('Kyle Daniel Gordon was the lead orchestrator on Rosalía’s LUX, recorded with the London Symphony '
          'Orchestra, and was one of the orchestrators on Ludwig Göransson’s score for Oppenheimer.', M, y, colw, size=12, lead=16) - 12
 
 y = head('Biography', y, colw)
@@ -78,7 +78,7 @@ y = para(bio, M, y, colw) - 12
 full = W - 2 * M
 y = min(y, H - M - 14 - ph - 50)
 y = head('Selected work', y, full)
-rows = [('Rosalía, LUX (2025)', 'Orchestrator on all 19 tracks · London Symphony Orchestra · AIR Studios'),
+rows = [('Rosalía, LUX (2025)', 'Lead orchestrator · London Symphony Orchestra · AIR Studios'),
         ('Oppenheimer (2023)', 'One of the orchestrators · score by Ludwig Göransson'),
         ('BBC Proms', 'Soul Revolution (2025, lead orchestrator) · Bond and Beyond (2026)'),
         ('San Francisco Symphony', 'The Little Bird, world premiere (2026), composer'),
@@ -93,7 +93,7 @@ y -= 10
 
 y = head('How to credit', y, full)
 notes = ['Name: Kyle Daniel Gordon (older credits read “Kyle Gordon”). He is not the comedian Kyle Gordon.',
-         'LUX: “orchestrator on LUX” or “orchestrated all 19 tracks of LUX”. Daníel Bjarnason conducted the LSO sessions, and other '
+         'LUX: “lead orchestrator on LUX”. Daníel Bjarnason conducted the LSO sessions, and other '
          'arrangers are credited on some tracks, including Caroline Shaw and Angélica Negrón.',
          'Grammys: LUX has 10 Grammy nominations, including Album of the Year.',
          'Oppenheimer: “one of the orchestrators on Oppenheimer” (part of the orchestration team), not “the orchestrator of Oppenheimer”. Other film and TV: “worked on”.']
