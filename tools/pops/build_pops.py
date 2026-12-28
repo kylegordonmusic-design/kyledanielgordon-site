@@ -90,13 +90,13 @@ def card(x):
 lead=s.index('<section aria-label="Concerts"'); rev=s.index('<section aria-label="Reviews"')
 sec=s[lead:rev]; hd=sec[:sec.index('<div style="display: grid;')]
 hd=hd.replace('aria-label="Concerts"','aria-label="Concerts and posters"').replace('Concerts &amp; talks','Concerts')
-grid='<div class="popgrid">'+''.join(card(x) for x in C)+'</div>\n<p style="margin: 34px 0 0; font-size: 14px; color: #625d55; max-width: 66ch">The posters were designed for this page. They are not the orchestras’ own artwork.</p>\n</section>\n'
+grid='<div class="popgrid">'+''.join(card(x) for x in C)+'</div>\n<p style="margin: 34px 0 0; font-size: 14px; color: #625d55; max-width: 66ch">Posters made for this site.</p>\n</section>\n'
 s=s[:lead]+hd+grid+s[rev:]
 s=s.replace('</head>',css+'</head>',1)
 s=s.replace('aria-current="page" class="cl" href="/live/"','class="cl" href="/live/"').replace('Home</a> / Live</span>','Home</a> / Orchestral pops</span>')
 i=s.index('<h1'); j=s.index('</header>',i)
 s=s[:i]+f'''<h1 style="margin: 0; display: flex; flex-direction: column; gap: 6px"><span style="{mono} font-size: 14px; font-weight: 400">Arrangements by Kyle Daniel Gordon</span><span style="font-family: 'Archivo', 'Arial Narrow', sans-serif; font-stretch: 62%; font-weight: 800; text-transform: uppercase; font-size: clamp(64px, 11vw, 176px); line-height: 0.86; letter-spacing: -0.01em">Orchestral pops</span></h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 62ch">Soul, gospel, film themes, calypso and Christmas, arranged for full orchestra. These are the concerts from 2025 to 2027: who played, who conducted, and what Kyle wrote for them. On two of the BBC Proms he also played the Royal Albert Hall organ.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 62ch">Kyle Daniel Gordon arranges for pops concerts, including the BBC Proms, the New York Philharmonic and the San Francisco Symphony.</p>
 </div>
 '''+s[j:]
 k=s.index('<section aria-label="Next"'); e=s.index('</main>',k)
