@@ -97,7 +97,7 @@ PROMS = [('2026', 'Creatividad en la Música', 'Speaker · on orchestrating LUX'
           'linear-gradient(160deg, #0c1424 0%, #3b5f8f 48%, #f3e3b0 100%)', ('The Concert to Connect', 'https://www.theconcerttoconnect.org/'), 'The Concert to Connect'),
          ('2026', 'Bond and Beyond', 'Arranger · organ on Radiohead’s “Spectre”', 'BBC Concert Orchestra · Daniel Bartholomew-Poyser, conductor · 25 August 2026',
           'linear-gradient(160deg, #0b0b0c 0%, #3a3330 45%, #c9a24a 100%)', ('Watch “Spectre” from the organ', 'https://www.instagram.com/kylegordonmusic/reel/Dejq7epTaDR/'), 'BBC Proms · Royal Albert Hall'),
-         ('2026', 'The Little Bird', 'Composer · world premiere', 'San Francisco Symphony · Davies Symphony Hall · May 2026',
+         ('2026', 'The Little Bird', 'Composer · world premiere', 'San Francisco Symphony · Davies Symphony Hall · 25 April 2026',
           'linear-gradient(160deg, #06281f 0%, #1f6b52 48%, #e9d27a 100%)', None, 'San Francisco Symphony'),
          ('2026', 'Marvin Gaye: Prince of Soul', 'Arrangements', 'BBC Concert Orchestra · Edwin Outwater, conductor · 14 August 2026',
           'linear-gradient(160deg, #0f1a3a 0%, #2a4fb8 50%, #f2c36b 100%)', None, 'BBC Proms · Royal Albert Hall'),
@@ -697,7 +697,7 @@ def live():
 {crumbs('<a class="cl" href="Home.dc.html" style="padding: 10px 0">Home</a>', 'Live')}
 {hero_title('BBC Proms · San Francisco Symphony', 'Live')}
 <p style="margin: 0; {MONO}; font-size: 15px; line-height: 1.45; max-width: 52ch">Arrangements, new music and the occasional turn at the Royal Albert Hall organ.</p>
-<p style="margin: 0; font-size: 17px; max-width: 64ch">At the BBC Proms, Kyle Daniel Gordon was lead orchestrator on <em>Soul Revolution</em> (2025) with the BBC Concert Orchestra, writing its finale and playing the Royal Albert Hall organ. In 2026 he arranged for <em>Bond and Beyond</em>, performing his arrangement of Radiohead’s “Spectre” on the organ, and contributed arrangements to <em>Marvin Gaye: Prince of Soul</em>. His piece <em>The Little Bird</em> was premiered by the San Francisco Symphony in May 2026.</p>
+<p style="margin: 0; font-size: 17px; max-width: 64ch">At the BBC Proms, Kyle Daniel Gordon was lead orchestrator on <em>Soul Revolution</em> (2025) with the BBC Concert Orchestra, writing its finale and playing the Royal Albert Hall organ. In 2026 he arranged for <em>Bond and Beyond</em>, performing his arrangement of Radiohead’s “Spectre” on the organ, and contributed arrangements to <em>Marvin Gaye: Prince of Soul</em>. His piece <em>The Little Bird</em> was premiered by the San Francisco Symphony in April 2026.</p>
 </div>
 </header>
 
