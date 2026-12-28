@@ -84,7 +84,8 @@ POPULAR = ['Frozen II', 'Star Wars: The Last Jedi', 'Star Wars: The Rise of Skyw
            'Cars on the Road', 'Fraggle Rock: Back to the Rock', 'Mira, Royal Detective', 'T.O.T.S.', 'Jerry & Marge Go Large', 'Mink!']
 GOLD = 'linear-gradient(165deg, #120d07 0%, #4a3315 38%, #b8893c 72%, #f1d9a0 100%)'
 RS_URL = 'https://www.rollingstone.com/music/music-features/rosalia-lux-collaborators-making-of-1235470741/'
-PRESS = [('Rolling Stone', '‘Art for Art’s Sake’: Rosalía’s Collaborators Reflect on ‘Lux’', 'Gordon on how the LUX orchestrations came about, alongside Daníel Bjarnason, Carminho and Yahritza.', RS_URL),
+PRESS = [('Associated Press', 'How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen', 'Dec 28, 2026, by Maria Sherman: orchestrator Kyle Daniel Gordon on writing for the London Symphony Orchestra on LUX.', 'https://www.news4jax.com/entertainment/2026/12/24/how-rosalias-grammy-nominated-lux-came-together-from-the-people-who-made-it-happen/'),
+         ('Rolling Stone', '‘Art for Art’s Sake’: Rosalía’s Collaborators Reflect on ‘Lux’', 'Gordon on how the LUX orchestrations came about, alongside Daníel Bjarnason, Carminho and Yahritza.', RS_URL),
          ('Rolling Stone Brasil', '‘Arte pela Arte’: colaboradores de Rosalía refletem sobre ‘Lux’', 'Portuguese edition of the Rolling Stone feature.', 'https://rollingstone.com.br/musica/arte-pela-arte-colaboradores-de-rosalia-refletem-sobre-lux/'),
          ('North Texan (University of North Texas)', 'Sound Mind', 'Fall 2026 alumni profile by Jessica DeLeón: from UNT lab-band bassist to orchestrating Rosalía’s LUX.', 'https://northtexan.unt.edu/issues/2026-fall/sound-mind.html'),
          ('The Pinkfong Company', 'Baby Shark teams up with the London Symphony Orchestra', 'Press release: the LSO version, recorded at LSO St Luke’s, was arranged and conducted by Kyle Gordon.', 'https://www.thepinkfongcompany.com/en/news/pr/121'),
